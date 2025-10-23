@@ -1,0 +1,78 @@
+.header .title {
+  color: aquamarine;
+}
+
+.section {
+  background-color: antiquewhite;
+  border: 1px solid black;
+}
+.section .title {
+  color: blueviolet;
+}
+
+.container {
+  margin-top: 20px;
+  border: 5px dotted brown;
+}
+.container__list {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+.container__list-item {
+  padding: 10px;
+  border: 1px solid chartreuse;
+  list-style: none;
+}
+
+.box-1 {
+  padding: 8px;
+  border: 1px solid cadetblue;
+}
+
+.box-2 {
+  border: 1px solid dodgerblue;
+  padding: 24px;
+}
+
+.grid {
+  --column: 1;
+  display: grid;
+  grid-template-columns: repeat(var(--column), 1fr);
+}
+.grid--2 {
+  --column: 2;
+}
+.grid--3 {
+  --column: 3;
+}
+.grid--4 {
+  --column: 4;
+}
+.grid--5 {
+  --column: 5;
+}
+.grid--6 {
+  --column: 6;
+}
+.grid--7 {
+  --column: 7;
+}
+.grid--8 {
+  --column: 8;
+}
+.grid--9 {
+  --column: 9;
+}
+.grid--10 {
+  --column: 10;
+}
+.grid--11 {
+  --column: 11;
+}
+.grid--12 {
+  --column: 12;
+}
+
+/*# sourceMappingURL=style.css.map */

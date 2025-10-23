@@ -1,0 +1,15 @@
+header {
+    background-color: lightgray;
+}
+
+.header .title {
+    text-transform: uppercase;
+}
+
+.section {
+    background-color: lightblue;
+}
+
+.section .title {
+    font-size: 40px;
+}

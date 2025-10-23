@@ -1,0 +1,66 @@
+@mixin flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+}
+
+@function getSize($multiplier: 1) {
+  @return #{$multiplier * 8}px
+}
+
+.header {
+  .title {
+    color: aquamarine;
+  }
+}
+
+
+.section {
+  background-color: antiquewhite;
+  border: 1px solid black;
+
+   .title {
+    color: blueviolet;
+   }
+}
+
+.container {
+  margin-top: 20px;
+  border: 5px dotted brown;
+
+  &__list {
+    @include flex-center;
+
+    &-item {
+      padding: 10px;
+      border: 1px solid chartreuse;
+      list-style: none;
+    }
+  }
+}
+
+.box-1 {
+  padding: getSize();
+  border: 1px solid cadetblue;
+}
+
+
+.box-2 {
+  border: 1px solid dodgerblue;
+
+  padding: getSize(3);
+}
+
+.grid {
+  --column: 1;
+
+  display: grid;
+  grid-template-columns: repeat(var(--column), 1fr);
+
+  @for $i from 2 through 12 {
+    &--#{$i} {
+    --column: #{$i};
+  }
+  }
+}
